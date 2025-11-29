@@ -1,0 +1,72 @@
+.editor-container {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.toolbar {
+    background-color: #f5f5f5;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-bottom: none;
+}
+
+.toolbar button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.toolbar-separator {
+    margin-left: 10px;
+}
+
+.page-height-input {
+    width: 70px;
+}
+
+#editor {
+    border: 1px solid #ccc;
+    min-height: 300px;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.editor-page {
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+    min-height: 50px;
+}
+
+.editor-page[contenteditable="true"] {
+    outline: none;
+}
+
+.page-break {
+    height: 20px;
+    background: linear-gradient(to bottom, #e0e0e0 0%, #f5f5f5 50%, #e0e0e0 100%);
+    border-top: 2px dashed #999;
+    border-bottom: 2px dashed #999;
+    margin: 0;
+    position: relative;
+    user-select: none;
+    pointer-events: none;
+}
+
+.page-break::after {
+    content: '--- Page Break ---';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 10px;
+    color: #666;
+    background: #f5f5f5;
+    padding: 0 10px;
+}
+
+.split-continuation {
+    border-left: 3px solid #4CAF50;
+    padding-left: 5px;
+}
